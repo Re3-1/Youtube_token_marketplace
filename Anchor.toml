@@ -1,0 +1,13 @@
+[programs.localnet]
+channel = "channel_program_id_placeholder"
+marketplace = "marketplace_program_id_placeholder"
+
+[workspace]
+members = [
+  "programs/channel",
+  "programs/marketplace"
+]
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"

@@ -1,0 +1,25 @@
+{
+  "name": "channel-marketplace-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@project-serum/anchor": "^0.35.0",
+    "@solana/spl-token": "^0.3.5",
+    "@solana/wallet-adapter-base": "^0.9.14",
+    "@solana/wallet-adapter-react": "^0.16.10",
+    "@solana/wallet-adapter-react-ui": "^0.16.10",
+    "@solana/wallet-adapter-wallets": "^0.16.10",
+    "@solana/web3.js": "^1.73.0",
+    "axios": "^1.4.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.14.1",
+    "tailwindcss": "^3.4.8",
+    "vite": "^5.0.0"
+  }
+}
